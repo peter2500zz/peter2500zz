@@ -38,7 +38,7 @@
       Gold Tier: &lt;= 75%
     </text>
     <rect x="160" y="65" width="160" height="8" fill="#f38ba8" rx="4" opacity="0.3"/>
-    <rect x="160" y="65" width="157.27820627919783" height="8" fill="#f38ba8" rx="4"/>
+    <rect x="160" y="65" width="157.187430298242" height="8" fill="#f38ba8" rx="4"/>
     <text x="320" y="95" font-size="11" text-anchor="end" fill="#cdd6f4" font-family="Calibri">
       Rank Up in 44.2/45.0 pts
     </text></g>
